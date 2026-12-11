@@ -1,0 +1,22 @@
+skip_local_validator = true
+
+[toolchain]
+# Use the sBPF v3 build toolchain required for devnet deployments.
+anchor_version = "1.2.2"
+solana_version = "4.3.1"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+crud_app = "C6h2afHJmqrvCtf2WeoFrFQNLTgSHesBgQMRMLFzwvhF"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test"
+
+[hooks]
